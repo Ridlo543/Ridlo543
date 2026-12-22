@@ -29,9 +29,9 @@
 I am an Indonesian software developer and graduated from **Sebelas Maret University**.  
 I focus on building practical software across web development, mobile development, and machine learning.
 
-- Currently working on **Neo Edukasi**
+- Contract software engineer at **Megumi Soft** (Tokyo, remote). Before that, 3 years on [Neo Edukasi](https://neo-edukasi.com)
 - Interested in **Software Development**, **Data**, and **Machine Learning**
-- Currently learning **Astro**, **Next.js**, **React**, **Flutter**, **Kotlin**, **Laravel**, and **Vue.js**
+- Working with **Laravel**, **Vue.js**, **Ruby on Rails**, **TypeScript**, **Next.js**, and **Python**
 - Reach me at **ridloabdullahulinnuha543@gmail.com**
 - Outside coding, I enjoy grinding games and improving systems step by step
 - Portfolio: [ridlo-portfolio-profile.vercel.app](https://ridlo-portfolio-profile.vercel.app)
